@@ -42,7 +42,7 @@ export default function LandingPage() {
             { name: "Contact", id: "contact" }
           ]}
           button={{ text: "Get a Quote", href: "#contact" }}
-          logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ie4gsp"
+          logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ErKPb38NvHP3FVfKDoFnBIH4lk/uploaded-1780931809093-ctvhnmf5.png"
           logoAlt="Noven Arc Construction Logo"
         />
       </div>
@@ -71,7 +71,7 @@ export default function LandingPage() {
         <InlineImageSplitTextAbout
           heading={[
             { type: "text", content: "About Noven Arc " },
-            { type: "image", src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ie4gsp", alt: "Noven Arc Construction Logo" },
+            { type: "image", src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ErKPb38NvHP3FVfKDoFnBIH4lk/uploaded-1780931809093-ctvhnmf5.png", alt: "Noven Arc Construction Logo" },
             { type: "text", content: " Construction" }
           ]}
           buttons={[
@@ -204,7 +204,7 @@ export default function LandingPage() {
       </div>
       <div id="footer" data-section="footer">
         <FooterBase
-          logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=72rm8u"
+          logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ErKPb38NvHP3FVfKDoFnBIH4lk/uploaded-1780931809093-ctvhnmf5.png"
           logoAlt="Noven Arc Construction Logo"
           logoText="Noven Arc Construction"
           copyrightText="© 2024 Noven Arc Construction. All rights reserved."
