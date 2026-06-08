@@ -65,7 +65,6 @@ export default function LandingPage() {
           mediaAnimation="blur-reveal"
           rating={5}
           ratingText="Trusted by industries nationwide"
-          useInvertedBackground={false}
         />
       </div>
       <div id="about" data-section="about">
@@ -194,7 +193,7 @@ export default function LandingPage() {
       <div id="contact" data-section="contact">
         <ContactText
           text="Ready to build a strong foundation for your next project? Get in touch with Noven Arc Construction today for a consultation or quote. Our team is ready to assist you."
-          animationType="blur-reveal"
+          animationType="reveal-blur"
           background={{ variant: "radial-gradient" }}
           useInvertedBackground={false}
           buttons={[
