@@ -52,17 +52,17 @@ export default function LandingPage() {
           description="Noven Arc Construction specializes in comprehensive groundworks, delivering robust and reliable foundations for projects of all scales. From site preparation to utility installation, we build with precision and integrity."
           background={{ variant: "plain" }}
           tag="Groundworks Experts"
-          tagAnimation="reveal-blur"
+          tagAnimation="blur-reveal"
           buttons={[
             { text: "Our Services", href: "#services" },
             { text: "View Projects", href: "#projects" }
           ]}
-          buttonAnimation="reveal-blur"
+          buttonAnimation="blur-reveal"
           mediaItems={[
             { imageSrc: "http://img.b2bpic.net/free-photo/man-using-excavator-digging-day-light_23-2149194784.jpg", imageAlt: "Large excavator digging ground on a construction site" },
             { imageSrc: "http://img.b2bpic.net/free-photo/construction-workers-are-installing-steel-rods-reinforced-concrete-beam_1150-6193.jpg", imageAlt: "Aerial view of a construction site with blueprints" }
           ]}
-          mediaAnimation="reveal-blur"
+          mediaAnimation="blur-reveal"
           rating={5}
           ratingText="Trusted by industries nationwide"
           useInvertedBackground={false}
@@ -78,7 +78,7 @@ export default function LandingPage() {
           buttons={[
             { text: "Learn More", href: "#" }
           ]}
-          buttonAnimation="reveal-blur"
+          buttonAnimation="blur-reveal"
           useInvertedBackground={true}
         />
       </div>
@@ -87,7 +87,7 @@ export default function LandingPage() {
           title="Our Groundbreaking Services"
           description="From initial site clearance to complex foundation work, Noven Arc Construction provides a full spectrum of groundworks solutions."
           tag="Services"
-          tagAnimation="reveal-blur"
+          tagAnimation="blur-reveal"
           textboxLayout="default"
           useInvertedBackground={false}
           features={[
@@ -103,7 +103,7 @@ export default function LandingPage() {
           description="Decades of experience and a commitment to excellence are reflected in our proven track record."
           tag="Reliability"
           tagIcon={Award}
-          tagAnimation="reveal-blur"
+          tagAnimation="blur-reveal"
           textboxLayout="default"
           useInvertedBackground={true}
           animationType="depth-3d"
@@ -120,7 +120,7 @@ export default function LandingPage() {
           title="Our Groundworks Projects"
           description="Explore a selection of our successful groundworks projects, demonstrating our versatility and expertise across various sectors."
           tag="Portfolio"
-          tagAnimation="reveal-blur"
+          tagAnimation="blur-reveal"
           textboxLayout="default"
           useInvertedBackground={false}
           gridVariant="bento-grid"
@@ -141,7 +141,7 @@ export default function LandingPage() {
           description="Our experienced professionals are the backbone of Noven Arc Construction, bringing expertise and passion to every groundwork project."
           textboxLayout="default"
           tag="Our Experts"
-          tagAnimation="reveal-blur"
+          tagAnimation="blur-reveal"
           useInvertedBackground={true}
           animationType="slide-up"
           groups={[
@@ -159,7 +159,7 @@ export default function LandingPage() {
           buttons={[
             { text: "Read All Reviews", href: "#" }
           ]}
-          buttonAnimation="reveal-blur"
+          buttonAnimation="blur-reveal"
           cardAnimation="slide-up"
           useInvertedBackground={false}
           testimonials={[
@@ -177,10 +177,10 @@ export default function LandingPage() {
           description="Find answers to common inquiries about our groundworks services, process, and commitment to quality."
           tag="Support"
           tagIcon={HelpCircle}
-          tagAnimation="reveal-blur"
+          tagAnimation="blur-reveal"
           textboxLayout="default"
           useInvertedBackground={true}
-          mediaAnimation="reveal-blur"
+          mediaAnimation="blur-reveal"
           faqsAnimation="slide-up"
           imageSrc="http://img.b2bpic.net/free-photo/high-angle-measuring-tools-desk-still-life_23-2150440922.jpg"
           imageAlt="Construction blueprint documents on a table"
@@ -194,7 +194,7 @@ export default function LandingPage() {
       <div id="contact" data-section="contact">
         <ContactText
           text="Ready to build a strong foundation for your next project? Get in touch with Noven Arc Construction today for a consultation or quote. Our team is ready to assist you."
-          animationType="reveal-blur"
+          animationType="blur-reveal"
           background={{ variant: "radial-gradient" }}
           useInvertedBackground={false}
           buttons={[
